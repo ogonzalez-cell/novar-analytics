@@ -1733,7 +1733,6 @@ const FR_D_2026H1 =[
 ];
 
 const ES_D_RECENT=[
-  ["2026-10-26", 2347.76, 328, null, 119.2, 327.48, 1184.33, 181, 83.97, 331.5, 75.3],
   ["2026-10-27", 2011.34, 298, 88.1, 124.33, 566.55, 1307.77, 203, 79.93, 498.86, 75.1],
   ["2026-10-28", 1994.57, 287, null, 137.49, 314.11, 1288.03, 204, 40.29, 300.63, 92.7],
   ["2026-10-29", 2088.79, 292, null, 129.75, 437.59, 1192.16, 185, 39.35, 129.24, 91.1],
@@ -1767,11 +1766,11 @@ const ES_D_RECENT=[
   ["2026-11-29", 1169.32, 158, null, 98.47, 206.9, 777.46, 117, 128.71, 421.54, 85.9],
   ["2026-11-30", 1635.63, 223, null, 112.57, 316.5, 970.25, 151, 160.48, 430.64, 80.6],
   ["2026-12-01", 1353.66, 188, null, 92.08, 213.24, 779.65, 126, 150.01, 244.3, 74.2],
-  ["2026-12-02", 1343.77, 185, null, 87.37, 425.22, 828.72, 134, 137.09, 392.25, 82.4]
+  ["2026-12-02", 1269.01, 184, null, 87.37, 570.64, 828.72, 134, 137.09, 392.25, 82.4],
+  ["2026-12-03", 1569.83, 214, null, 88.23, 383.0, 862.29, 138, 105.31, 412.79, 79.5]
 ];
 
 const FR_D_RECENT=[
-  ["2026-10-26", 112.0, 11, null, 15.87, 8.75, 83.72, 10, 8.44, 0.0, 100.0],
   ["2026-10-27", 154.0, 17, 95.1, 20.63, 61.25, 100.38, 12, 7.36, 0.0, 100.0],
   ["2026-10-28", 97.0, 11, null, 17.46, 26.25, 133.7, 16, 7.72, 8.75, 100.0],
   ["2026-10-29", 169.75, 17, null, 17.48, 17.5, 181.18, 22, 6.35, 8.33, 98.5],
@@ -1805,7 +1804,8 @@ const FR_D_RECENT=[
   ["2026-11-29", 159.25, 16, null, 20.85, 43.75, 109.55, 14, 15.22, 17.5, 98.0],
   ["2026-11-30", 278.25, 28, null, 27.69, 70.0, 104.55, 13, 32.1, 17.5, 100.0],
   ["2026-12-01", 468.33, 47, null, 23.35, 61.25, 76.23, 9, 21.67, 17.5, 95.2],
-  ["2026-12-02", 336.0, 34, null, 14.58, 70.0, 33.74, 4, 20.53, 17.5, 100.0]
+  ["2026-12-02", 301.0, 32, null, 15.03, 78.75, 33.74, 4, 20.53, 17.5, 100.0],
+  ["2026-12-03", 185.5, 20, null, 15.55, 43.75, 50.4, 6, 11.66, 0.0, 97.1]
 ];
 
 // Weekly 2026 (fallback for ranges >31d)
@@ -1823,51 +1823,52 @@ const FR_W25=[["2025-01-01",118.80,15,176,88.3,0.00,0.00,0.0,16.34,2,96.3,0,0],[
 // (kept for long-range fallback; not used in MTD view)
 
 const ES_P=[
-  ["B08CC9JM62", "NOVAR ECOGEL Jeringuilla contra cucarachas | Eficacia Profesional| Elimina 50 cucarachas con una Sola Gota, insectos | 10 gr Ecopack", 29783.67, 4798, 6511, 40.62, "Winning", 1858.32, 6295.78, 3.39, 23776.34, "4300"],
-  ["B0DVH36RRW", "ECOGEL | Pack Trampa y Jeringuilla para Cucarachas | Alta Eficacia con Insecticida Atrayente de Máxima Potencia | Gran Poder aniquilador (Packing may vary)", 5534.39, 459, 155, 10.0, "Winning", 255.89, 431.29, 1.69, 2971.04, "4237"],
-  ["B09BDF1KRD", "NOVAR ECOGEL Jeringuilla contra cucarachas | Eficacia Profesional| Elimina 50 cucarachas con una Sola Gota, insectos | 10 gr Ecopack (ECOGEL)", 3927.78, 638, 1244, 58.13, "Winning", 0.0, 0.0, 0, 0.0, "4221-EAN-valido"],
-  ["B089WFTMWT", "ECOGEL Hormigas | Eficacia Profesional | Jeringa 10gr Ecopack | 1 unidad | Caja de cartón (4301)", 1915.78, 310, 2097, 200.99, "Winning", 211.89, 591.22, 2.79, 905.2, "4301-combinado sin etiqueta"],
-  ["B0DVGZ1FCT", "ECOGEL Hormigas | Eficacia Profesional | Jeringa 10gr Ecopack | 1 unidad | Caja de cartón (PACK)", 819.76, 68, 723, 318.97, "Winning", 122.76, 323.46, 2.63, 251.58, "4236"],
-  ["B0D7D6ZW77", "ECOGEL Trampa Cucarachas | Trampa con Insecticida | Máxima atracción | Gran Poder aniquilador | Protección hasta 6 Meses (ECOGEL)", 402.67, 64, 544, 251.08, "Winning", 0.0, 0.0, 0, 0.0, "4302"],
-  ["B07DJ6D1ZN", "ECOGEL Trampa Hormigas | Trampa con insecticida | Máxima atracción | Elimina la Colonia Entera | Efectivo en Interiores y Exteriores | 3 trampas", 139.73, 22, 2498, 1461.0, "Winning", 6.06, 18.36, 3.03, 179.8, "CR-WGLA-DPN4-combinado sin etiqueta"],
-  ["B0CT618G2H", "NOVAR Sayonara Trampa para Moscas Reutilizable con 3 Cebos Hidrosolubles | 4 Semanas de Eficacia | Sin Insecticida | Colgada o de Pie | 100% Reciclable", 32.1, 3, 111, 1110.0, "Winning", 52.42, 10.7, 0.2, 0.0, "4203"],
-  ["B071GTBCWF", "ECOGEL Trampa Cucarachas | Trampa con Insecticida | Máxima atracción | Gran Poder aniquilador | Protección hasta 6 Meses (ECOGEL)", 13.7, 2, 1, 15.0, "Losing to Others", 0.0, 0.0, 0, 849.4, "4026"]
+  ["B08CC9JM62", "NOVAR ECOGEL Jeringuilla contra cucarachas | Eficacia Profesional| Elimina 50 cucarachas con una Sola Gota, insectos | 10 gr Ecopack", 28871.52, 4654, 6354, 41.25, "Winning", 1811.17, 6086.64, 3.36, 23542.5, "4300"],
+  ["B0DVH36RRW", "ECOGEL | Pack Trampa y Jeringuilla para Cucarachas | Alta Eficacia con Insecticida Atrayente de Máxima Potencia | Gran Poder aniquilador (Packing may vary)", 5623.31, 466, 140, 9.09, "Winning", 261.39, 455.25, 1.74, 2875.2, "4237"],
+  ["B09BDF1KRD", "NOVAR ECOGEL Jeringuilla contra cucarachas | Eficacia Profesional| Elimina 50 cucarachas con una Sola Gota, insectos | 10 gr Ecopack (ECOGEL)", 3883.94, 630, 1224, 59.13, "Winning", 0.0, 0.0, 0, 0.0, "4221-EAN-valido"],
+  ["B089WFTMWT", "ECOGEL Hormigas | Eficacia Profesional | Jeringa 10gr Ecopack | 1 unidad | Caja de cartón (4301)", 1885.28, 304, 2095, 206.74, "Winning", 202.37, 541.94, 2.68, 855.6, "4301-combinado sin etiqueta"],
+  ["B0DVGZ1FCT", "ECOGEL Hormigas | Eficacia Profesional | Jeringa 10gr Ecopack | 1 unidad | Caja de cartón (PACK)", 819.76, 68, 720, 322.39, "Winning", 122.55, 311.48, 2.54, 263.56, "4236"],
+  ["B0D7D6ZW77", "ECOGEL Trampa Cucarachas | Trampa con Insecticida | Máxima atracción | Gran Poder aniquilador | Protección hasta 6 Meses (ECOGEL)", 382.77, 62, 539, 260.81, "Winning", 0.0, 0.0, 0, 0.0, "4302"],
+  ["B07DJ6D1ZN", "ECOGEL Trampa Hormigas | Trampa con insecticida | Máxima atracción | Elimina la Colonia Entera | Efectivo en Interiores y Exteriores | 3 trampas", 133.61, 21, 2496, 1461.0, "Losing to Others", 6.69, 18.36, 2.74, 179.8, "CR-WGLA-DPN4-combinado sin etiqueta"],
+  ["B0CT618G2H", "NOVAR Sayonara Trampa para Moscas Reutilizable con 3 Cebos Hidrosolubles | 4 Semanas de Eficacia | Sin Insecticida | Colgada o de Pie | 100% Reciclable", 32.1, 3, 111, 1110.0, "Winning", 50.35, 10.7, 0.21, 0.0, "4203"],
+  ["B071GTBCWF", "ECOGEL Trampa Cucarachas | Trampa con Insecticida | Máxima atracción | Gran Poder aniquilador | Protección hasta 6 Meses (ECOGEL)", 13.7, 2, 1, 15.0, "Losing to Others", 0.0, 0.0, 0, 849.4, "4026"],
+  ["B0H87S3SSG", "NOVAR Sayonara Mosquitos Spray 750ml | Acción Física Sin Biocidas | Elimina Adultos, Huevos y Larvas | Biodegradable, Sin Olor, No Mancha | Apto en Plantas", 13.18, 1, 216, 1461.0, "Winning", 0.0, 0.0, 0, 0.0, "4077"]
 ];
 
 const FR_P=[
-  ["B08CC9JM62", "ECOGEL Seringue Anti-Cafards | Efficacité Professionnelle | Élimine 50 Cafards avec Une Seule Goutte | Appât Gel Insecticide Puissant et Rapide | Ecopack 10g", 4509.84, 507, 6527, 383.94, "Winning", 601.73, 2294.97, 3.81, 1961.71, "4300"],
-  ["B07DJ6D1ZN", "Ecogel Piège Fourmis", 26.67, 4, 2498, 1461.0, "Winning", 0.0, 0.0, 0, 31.25, "CR-WGLA-DPN4-combinado sin etiqueta"],
-  ["B089WFTMWT", "ECOGEL NOVAR 4301 Gel Insecticide Appât contre les fourmis appliqué avec une seringue 10 Grammes Format Ecopack", 20.0, 3, 2098, 1461.0, "Winning", 4.27, 0.0, 0.0, 56.25, "4301-combinado sin etiqueta"]
+  ["B08CC9JM62", "ECOGEL Seringue Anti-Cafards | Efficacité Professionnelle | Élimine 50 Cafards avec Une Seule Goutte | Appât Gel Insecticide Puissant et Rapide | Ecopack 10g", 4501.09, 508, 6354, 371.58, "Winning", 602.4, 2286.22, 3.8, 1886.74, "4300"],
+  ["B07DJ6D1ZN", "Ecogel Piège Fourmis", 20.0, 3, 2496, 1461.0, "Winning", 0.0, 0.0, 0, 31.25, "CR-WGLA-DPN4-combinado sin etiqueta"],
+  ["B089WFTMWT", "ECOGEL NOVAR 4301 Gel Insecticide Appât contre les fourmis appliqué avec une seringue 10 Grammes Format Ecopack", 20.0, 3, 2095, 1461.0, "Winning", 4.63, 0.0, 0.0, 50.0, "4301-combinado sin etiqueta"]
 ];
 
 const ES_CAMPS=[
-  ["SP - CUCARACHAS - GENÉRICO", "SP", "enabled", 951.04, 3198.21, 52709, 1134, 30.0, 3.36],
-  ["SB - Cucarachas - Genérica", "SB", "enabled", 900.35, 3797.6, 163350, 1490, 24.0, 4.22],
-  ["ES - SP - CUCARACHAS - Brand KW", "SP", "enabled", 413.05, 1522.83, 66256, 521, 27.0, 3.69],
-  ["ES - SP - ECONOVAR - Brand KW - Ecogel", "SP", "enabled", 389.98, 1765.46, 534833, 509, 22.0, 4.53],
-  ["ES - SP - CUCARACHAS - JERINGUILLA - GENÉRICO", "SP", "enabled", 181.1, 736.05, 10988, 261, 25.0, 4.06],
-  ["ES - SP - ECONOVAR - Brand ASINs", "SP", "enabled", 121.12, 596.59, 6604, 242, 20.0, 4.93],
-  ["ES - SP - Hormigas - Genérica", "SP", "enabled", 96.5, 355.1, 26073, 144, 27.0, 3.68],
-  ["ES - SP - Hormigas - Categoria", "SP", "enabled", 92.34, 350.78, 9571, 135, 26.0, 3.8],
-  ["SP- jeringuilla - Competitor asins", "SP", "enabled", 92.26, 475.16, 4593, 163, 19.0, 5.15],
-  ["ES - SP - Hormigas - Auto", "SP", "enabled", 71.32, 262.86, 56004, 130, 27.0, 3.69],
-  ["SB - Todo - Brand keywords", "SB", "enabled", 48.29, 506.71, 2987, 99, 10.0, 10.49],
-  ["SP - Mosquitos - Auto", "SP", "paused", 27.06, 0.0, 2976, 43, 0.0, 0.0],
-  ["ES - SP - Hormigas - Genérica - Jeringuilla", "SP", "enabled", 24.33, 122.62, 16265, 34, 20.0, 5.04],
-  ["SP - Moscas - Generic KW", "SP", "paused", 22.59, 10.7, 1699, 44, 211.0, 0.47],
-  ["ES - SP - ECONOVAR - Brand KW", "SP", "enabled", 21.37, 144.84, 1501, 27, 15.0, 6.78],
-  ["SD - Cucarachas - Remarketing de vistas", "SD", "paused", 3.69, 0.0, 6738, 23, 0.0, 0.0],
-  ["NOVAR | SP | KW | Manual", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
-  ["CUCARACHAS - TRAMPA - Auto", "SP", "enabled", 0.0, 0.0, 77, 0, 0.0, 0],
+  ["SP - CUCARACHAS - GENÉRICO", "SP", "enabled", 932.47, 3170.42, 54010, 1117, 29.0, 3.4],
+  ["SB - Cucarachas - Genérica", "SB", "enabled", 898.82, 3870.69, 163317, 1495, 23.0, 4.31],
+  ["ES - SP - CUCARACHAS - Brand KW", "SP", "enabled", 398.72, 1413.69, 63852, 486, 28.0, 3.55],
+  ["ES - SP - ECONOVAR - Brand KW - Ecogel", "SP", "enabled", 382.75, 1723.16, 530924, 490, 22.0, 4.5],
+  ["ES - SP - CUCARACHAS - JERINGUILLA - GENÉRICO", "SP", "enabled", 181.03, 729.98, 11066, 258, 25.0, 4.03],
+  ["ES - SP - ECONOVAR - Brand ASINs", "SP", "enabled", 121.43, 590.52, 6931, 254, 21.0, 4.86],
+  ["ES - SP - Hormigas - Genérica", "SP", "enabled", 95.56, 342.78, 27504, 142, 28.0, 3.59],
+  ["SP- jeringuilla - Competitor asins", "SP", "enabled", 91.14, 463.56, 4699, 163, 20.0, 5.09],
+  ["ES - SP - Hormigas - Categoria", "SP", "enabled", 89.98, 320.66, 9337, 131, 28.0, 3.56],
+  ["ES - SP - Hormigas - Auto", "SP", "enabled", 65.37, 219.94, 53290, 120, 30.0, 3.36],
+  ["SB - Todo - Brand keywords", "SB", "enabled", 47.87, 517.73, 2940, 102, 9.0, 10.82],
+  ["SP - Mosquitos - Auto", "SP", "paused", 26.0, 0.0, 2856, 41, 0.0, 0.0],
+  ["ES - SP - Hormigas - Genérica - Jeringuilla", "SP", "enabled", 23.44, 104.34, 11928, 33, 22.0, 4.45],
+  ["ES - SP - ECONOVAR - Brand KW", "SP", "enabled", 22.41, 150.96, 1649, 29, 15.0, 6.74],
+  ["SP - Moscas - Generic KW", "SP", "paused", 21.58, 10.7, 1644, 42, 202.0, 0.5],
+  ["SD - Cucarachas - Remarketing de vistas", "SD", "paused", 2.64, 0.0, 3470, 16, 0.0, 0.0],
+  ["NOVAR | SP | ASIN | Manual", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
   ["SD - Todo - Brand asins", "SD", "paused", 0.0, 0.0, 0, 0, 0.0, 0],
-  ["NOVAR | SP | ASIN | Manual", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0]
+  ["NOVAR | SP | KW | Manual", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
+  ["CUCARACHAS - TRAMPA - Auto", "SP", "enabled", 0.0, 0.0, 77, 0, 0.0, 0]
 ];
 
 const FR_CAMPS=[
-  ["IA - Cucarachas - Category", "SP", "enabled", 347.77, 670.81, 50706, 348, 52.0, 1.93],
-  ["FR - SP - Cucarachas - Competitor asins", "SP", "enabled", 162.92, 960.83, 41817, 355, 17.0, 5.9],
-  ["FR - SP - Econovar - Brand KW", "SP", "enabled", 55.85, 427.08, 1217, 72, 13.0, 7.65],
-  ["FR - SP - Cucarachas - Generic KW", "SP", "enabled", 39.46, 236.25, 37731, 108, 17.0, 5.99],
+  ["IA - Cucarachas - Category", "SP", "enabled", 342.65, 644.56, 49870, 346, 53.0, 1.88],
+  ["FR - SP - Cucarachas - Competitor asins", "SP", "enabled", 163.92, 969.58, 41664, 356, 17.0, 5.91],
+  ["FR - SP - Econovar - Brand KW", "SP", "enabled", 55.96, 409.58, 1196, 71, 14.0, 7.32],
+  ["FR - SP - Cucarachas - Generic KW", "SP", "enabled", 44.5, 262.5, 39131, 115, 17.0, 5.9],
   ["FR - IA - Hormigas - Performance", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
   ["Ecogel Cucarachas (FR)", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
   ["FR - SP - Hormigas - Generic KW", "SP", "enabled", 0.0, 0.0, 0, 0, 0.0, 0],
@@ -2669,40 +2670,36 @@ function renderProdsTable(){
 
 const PNL_DATA={
   "mtd": {
-    "label": "MTD diciembre 2026 (1–2 dic)",
-    "fromDate": "2026-12-01",
-    "toDate": "2026-12-02",
+    "label": "MTD diciembre 2026 (1–3 dic)",
     "es": {
-      "sales": 1443.55,
-      "refunds": -48.71,
-      "promos": -22.97,
+      "sales": 2789.01,
+      "refunds": -67.07,
+      "promos": -35.93,
       "reimb": 3.44,
-      "otherIncome": 63.22,
-      "revenue": 1438.53,
-      "fees": -137.84,
-      "shipping": -572.47,
+      "otherIncome": 113.92,
+      "revenue": 2803.37,
+      "fees": -269.5,
+      "shipping": -1117.13,
       "adSpend": -148.75,
       "expenses": 0,
-      "net": 579.47
+      "net": 1267.99
     },
     "fr": {
-      "sales": 219.15,
-      "refunds": 0,
-      "promos": -0.83,
+      "sales": 367.9,
+      "refunds": -17.5,
+      "promos": -2.33,
       "reimb": 0,
-      "otherIncome": 4.16,
-      "revenue": 222.48,
-      "fees": -23.62,
-      "shipping": -61.94,
+      "otherIncome": 15.62,
+      "revenue": 363.69,
+      "fees": -38.12,
+      "shipping": -111.1,
       "adSpend": -117.67,
       "expenses": 0,
-      "net": 19.25
+      "net": 96.8
     }
   },
   "prev": {
     "label": "Noviembre 2026",
-    "fromDate": "2026-11-01",
-    "toDate": "2026-11-30",
     "es": {
       "sales": 45945.7,
       "refunds": -1803.54,
@@ -2763,33 +2760,31 @@ const PNL_DATA={
   },
   "ytd": {
     "label": "YTD 2026 (ene–dic)",
-    "fromDate": "2026-01-01",
-    "toDate": "2026-12-02",
     "es": {
-      "sales": 615242.59,
-      "refunds": -15580.98,
-      "promos": -7389.72,
+      "sales": 616588.05,
+      "refunds": -15599.34,
+      "promos": -7402.68,
       "reimb": 1384.11,
-      "otherIncome": 14566.61,
-      "revenue": 608222.61,
-      "fees": -62997.86,
-      "shipping": -252490.22,
+      "otherIncome": 14617.31,
+      "revenue": 609587.45,
+      "fees": -63129.52,
+      "shipping": -253034.88,
       "adSpend": -41538.98,
       "expenses": 0.0,
-      "net": 265507.17
+      "net": 266195.69
     },
     "fr": {
-      "sales": 43568.51,
-      "refunds": -1054.81,
-      "promos": -818.33,
+      "sales": 43717.26,
+      "refunds": -1072.31,
+      "promos": -819.83,
       "reimb": 66.9,
-      "otherIncome": 2333.37,
-      "revenue": 44095.64,
-      "fees": -4977.57,
-      "shipping": -24503.88,
+      "otherIncome": 2344.83,
+      "revenue": 44236.85,
+      "fees": -4992.07,
+      "shipping": -24553.04,
       "adSpend": -5900.35,
       "expenses": 0.0,
-      "net": 9712.26
+      "net": 9789.81
     }
   },
   "y2025": {
